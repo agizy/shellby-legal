@@ -3,161 +3,235 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shellby — Privacy Policy</title>
-<style>
-:root { color-scheme: light dark; }
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: #faf7f2;
-  color: #1c1917;
-  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-}
-main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-header.site {
-  display: flex; align-items: center; gap: .75rem;
-  padding: 1rem 1.25rem; border-bottom: 1px solid #e7e0d4;
-  background: #fffdf9;
-}
-header.site img { width: 40px; height: 40px; border-radius: 10px; }
-header.site a { color: inherit; text-decoration: none; font-weight: 650; letter-spacing: -.01em; }
-header.site nav { margin-left: auto; display: flex; gap: 1rem; font-size: .9rem; }
-h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 .5rem; }
-h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; letter-spacing: -.01em; }
-h3 { font-size: 1.05rem; margin: 1.75rem 0 .35rem; }
-p, li { color: #2b2724; }
-ul, ol { padding-left: 1.35rem; }
-li { margin: .25rem 0; }
-hr { border: 0; border-top: 1px solid #e7e0d4; margin: 2.5rem 0; }
-a { color: #9a5b00; }
-/* Long URLs wrap instead of scrolling the page sideways at 320px. */
-main a, main code { overflow-wrap: anywhere; }
-.meta { color: #6b645c; font-size: .9rem; }
-.card {
-  display: block; padding: 1.25rem 1.35rem; margin: 1rem 0;
-  background: #fffdf9; border: 1px solid #e7e0d4; border-radius: 14px;
-  text-decoration: none; color: inherit;
-}
-.card:hover { border-color: #d8cbb4; }
-.card strong { display: block; font-size: 1.05rem; margin-bottom: .15rem; }
-.card span { color: #6b645c; font-size: .92rem; }
-footer.site { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 3rem; color: #6b645c; font-size: .85rem; }
-@media (prefers-color-scheme: dark) {
-  body { background: #14110f; color: #f2ece2; }
-  p, li { color: #ddd5c8; }
-  header.site { background: #1b1714; border-color: #2e2823; }
-  .card { background: #1b1714; border-color: #2e2823; }
-  a { color: #f0b45e; }
-  .meta, .card span, footer.site { color: #a79d8f; }
-  hr { border-color: #2e2823; }
-}
-</style>
+<title>Privacy Policy · Shellby</title>
+<meta name="description" content="How Shellby handles your data: recipes, favorites and settings stay on your device, no account, no server-side profile. Effective December 2026.">
+<link rel="icon" href="assets/img/favicon.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/app-icon.png">
+<meta property="og:title" content="Privacy Policy · Shellby">
+<meta property="og:description" content="Minimal data collection. No backend server that stores your personal data.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/site.css">
+<script defer src="assets/js/site.js"></script>
 </head>
 <body>
-<header class="site">
-  <img src="logo.png" alt="">
-  <a href="index.html">Shellby</a>
-  <nav>
-    <a href="privacy-policy.html">Privacy</a>
-    <a href="terms-of-service.html">Terms</a>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/app-icon.png" alt="" width="26" height="26">
+      <span class="brand-word">Shellby</span>
+      <span class="brand-sub">Legal</span>
+    </a>
+    <nav class="site-nav" aria-label="Legal documents">
+      <a href="privacy-policy.html" aria-current="page">Privacy</a>
+      <a href="terms-of-service.html">Terms</a>
+      <a href="data-deletion.html">Data deletion</a>
+      <a href="mailto:support@shellby.app">Contact</a>
+    </nav>
+  </div>
 </header>
-<main>
-<h1>Privacy Policy for Shellby</h1>
-<p><strong>Effective Date:</strong> October 2026</p>
-<h2>Introduction</h2>
-<p>Shellby ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
-<p><strong>Key Point: Minimal Data Collection.</strong> Shellby has no accounts and keeps your recipes, favorites and lists on your device. The only data our own server receives is what it needs to check a purchase with Apple or Google (see "In-App Purchases" below).</p>
-<h2>COPPA Compliance</h2>
-<p>This app is not directed at children under 13. We do not knowingly collect personal information from children under 13. Our age-gate system prevents minors from accessing features that involve data processing. If we learn that a child under 13 has provided us with personal information, we will delete it immediately.</p>
-<h2>Information We Collect</h2>
-<h3>1. Local Data Storage</h3>
-<p>All your data is stored <strong>locally on your device</strong> using encrypted local storage:</p>
-<ul>
-<li>Favorite recipes</li>
-<li>Shopping list items</li>
-<li>App settings and preferences</li>
-<li>Recipe viewing history</li>
-<li>Premium purchase status</li>
-</ul>
-<p>This data never leaves your device unless you explicitly use the Export feature. Your premium status is the one exception: see the next section.</p>
-<h3>2. In-App Purchases</h3>
-<p>Payment is handled entirely by Apple (App Store) or Google (Play Store). We never see your name, payment card or store account.</p>
-<p>When you buy or restore Premium, the app sends the purchase to our verification server at <code>api.shellby.app</code>, which asks Apple or Google whether it is genuine. Each request contains:</p>
-<ul>
-<li>the product you bought, and the purchase or transaction ID</li>
-<li>the store's signed purchase record (Apple) or purchase token (Google)</li>
-<li>a random install ID the app creates once (not linked to your device, name or store account)</li>
-<li>on supported devices, a device-integrity token from Apple App Attest or Google Play Integrity, used to check that the request comes from the real app</li>
-<li>your IP address, which every internet request carries</li>
-</ul>
-<p>The server keeps a short record so one purchase can't be copied to many devices: a one-way hash of the purchase ID (never the ID or token itself), the install ID, the product, and when it was first and last seen. These records are deleted 12 months after their last use. Server logs, which include IP addresses, are kept for up to 30 days. Nothing else is stored, and no account is created.</p>
-<h3>3. Analytics</h3>
-<p>If you have confirmed adult age (13+) via our age screen, anonymized analytics data is sent via Firebase Analytics to help us improve the app. You can disable this at any time in Settings → Privacy. No analytics data is collected from users under 13.</p>
-<h3>4. Crash Reporting</h3>
-<p>If the app crashes, anonymized crash data may be sent via Firebase Crashlytics to help us fix bugs. This is enabled only after you confirm you are 13 or older. No crash data is collected from users under 13.</p>
-<h3>5. Photos and Fonts</h3>
-<p>Recipe photos are loaded from Wikimedia Commons, and some display fonts are downloaded from Google Fonts the first time they are used. These services receive your IP address, as any website you open would; the app sends them nothing else.</p>
-<h2>How We Use Your Information</h2>
-<ol>
-<li><strong>App Functionality:</strong> To provide recipe browsing, cooking mode, and timer features</li>
-<li><strong>Favorites &amp; Shopping List:</strong> To save your preferences locally</li>
-<li><strong>Purchase Verification:</strong> To check purchases with Apple or Google and stop one purchase from being copied to many devices</li>
-<li><strong>Crash Reporting:</strong> To identify and fix bugs</li>
-<li><strong>Analytics (opt-in):</strong> To improve app features and performance</li>
-</ol>
-<h2>Data Sharing</h2>
-<p><strong>We do not sell, trade, or rent your personal information to third parties.</strong> Advertising (Google AdMob) and analytics are only enabled for users who have confirmed adult age; no ads or tracking are served to users under 13. Data may be processed by:</p>
-<ul>
-<li>Google (Firebase Analytics, Firebase Crashlytics, AdMob for adult-confirmed users; Google Play, to verify Android purchases; Google Fonts)</li>
-<li>Apple (App Store, to verify iOS purchases)</li>
-<li>Fly.io, which hosts our verification server</li>
-<li>Neon, which hosts the database for the purchase records (in Germany)</li>
-<li>Wikimedia Commons, for recipe photos</li>
-</ul>
-<p>These providers have their own privacy policies and data processing practices.</p>
-<h2>Data Security</h2>
-<p>Apart from the purchase records described above, your data is stored locally on your device:</p>
-<ul>
-<li>Your favorites and settings are as secure as your device</li>
-<li>We recommend using device lock screen security</li>
-<li>Backups are your responsibility via the Export feature</li>
-</ul>
-<p>Local storage is encrypted using AES-256 encryption with keys stored in the platform keystore (iOS Keychain / Android Keystore). Sensitive data shared with home-screen widgets (such as your shopping list) is encrypted before it leaves the app's encrypted storage.</p>
-<p><strong>Exported backups are not encrypted by the app.</strong> They are created only when you choose the Export feature and are your responsibility to store securely.</p>
-<h2>Your Rights and Choices</h2>
-<ul>
-<li><strong>Export Your Data:</strong> Use the "Export Data" feature in Settings to create a JSON backup of your favorites and settings.</li>
-<li><strong>Delete Your Data:</strong> Use "Clear all data" in Settings → Privacy to remove your locally stored data, or uninstall the app. Your age confirmation and purchase entitlement are kept so the app does not re-ask for them or degrade a paid plan.</li>
-<li><strong>Withdraw Consent:</strong> You can disable analytics tracking at any time in Settings.</li>
-<li><strong>Purchase Records:</strong> Because there is no account, we can't tell which server record is yours. To have it deleted, email privacy@shellby.app with the order or transaction ID from your Apple or Google receipt, and we will delete the matching record.</li>
-</ul>
-<h2>European Users (GDPR) and California Residents (CCPA)</h2>
-<p>Agizy LLC, the publisher of Shellby, is the controller of the data described here. We process it on these legal bases:</p>
-<ul>
-<li><strong>Contract:</strong> checking a purchase so we can deliver what you bought</li>
-<li><strong>Legitimate interests:</strong> preventing one purchase from being copied to many devices, and keeping the server secure (logs)</li>
-<li><strong>Consent:</strong> analytics, which you can turn off in Settings</li>
-</ul>
-<p>You have the right to access, correct or delete your data, to object to its processing, and to complain to your local data protection authority. To use these rights, email privacy@shellby.app. We do not sell or share personal information as defined by the CCPA.</p>
-<h2>Children's Privacy</h2>
-<p>We comply with the Children's Online Privacy Protection Act (COPPA). Our age-gate system:</p>
-<ul>
-<li>Asks for birth month and year (a neutral age screen) the first time you use a feature that needs it, such as cooking along, sharing or Premium, and always before analytics, crash reporting, advertising or a new purchase begins. Restoring an earlier purchase from Settings checks it with our server without the age screen, because the store requires restore to stay available; that check sends only the purchase details listed under "In-App Purchases"</li>
-<li>Blocks analytics, advertising, tracking, and crash reporting for users under 13</li>
-<li>Restricts social and paid features (discovery challenges, family sync, purchases) for users under 13 with a parental-gate placeholder</li>
-<li>Never collects personal information from minors</li>
-</ul>
-<p>If you believe a child under 13 has provided us with data, contact us immediately at privacy@shellby.app.</p>
-<h2>Contact Us</h2>
-<ul>
-<li>Email: support@shellby.app</li>
-<li>Privacy inquiries: privacy@shellby.app</li>
-</ul>
-<h2>Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Changes will be posted at: <a href="https://agizy.github.io/shellby-legal/privacy-policy.html">https://agizy.github.io/shellby-legal/privacy-policy.html</a></p>
-<hr>
-<p>Thank you for using Shellby!</p></main>
-<footer class="site">Shellby is published by Agizy LLC. Questions: <a href="mailto:support@shellby.app">support@shellby.app</a>.</footer>
+
+<main id="main">
+  <div class="wrap doc">
+
+    <div class="doc-head">
+      <p class="eyebrow">Shellby legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="doc-meta">
+        <span>Effective December 2026</span>
+        <span>Applies to Shellby for iOS and Android</span>
+        <span>Agizy LLC</span>
+      </p>
+      <p class="lead">Shellby keeps your recipes, favorites and shopping list on your device.
+        There is no account and no server-side profile. This page explains the details.</p>
+    </div>
+
+    <details class="toc-mobile">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#introduction"><span class="num">01</span> Introduction</a></li>
+        <li><a href="#coppa"><span class="num">02</span> COPPA Compliance</a></li>
+        <li><a href="#information-we-collect"><span class="num">03</span> Information We Collect</a></li>
+        <li><a href="#how-we-use"><span class="num">04</span> How We Use Your Information</a></li>
+        <li><a href="#data-sharing"><span class="num">05</span> Data Sharing</a></li>
+        <li><a href="#data-security"><span class="num">06</span> Data Security</a></li>
+        <li><a href="#your-rights"><span class="num">07</span> Your Rights and Choices</a></li>
+        <li><a href="#european-users-gdpr-and-california-residents-ccpa"><span class="num">08</span> European Users (GDPR) and California Residents (CCPA)</a></li>
+        <li><a href="#childrens-privacy"><span class="num">09</span> Children's Privacy</a></li>
+        <li><a href="#contact"><span class="num">10</span> Contact Us</a></li>
+        <li><a href="#changes"><span class="num">11</span> Changes to This Policy</a></li>
+      </ol>
+    </details>
+
+    <nav class="toc" aria-label="Contents">
+      <p class="toc-title">Contents</p>
+      <div class="toc-rail">
+        <span class="toc-dot" aria-hidden="true"></span>
+        <ol>
+          <li><a href="#introduction"><span class="num">01</span> Introduction</a></li>
+          <li><a href="#coppa"><span class="num">02</span> COPPA Compliance</a></li>
+          <li><a href="#information-we-collect"><span class="num">03</span> Information We Collect</a></li>
+          <li><a href="#how-we-use"><span class="num">04</span> How We Use Your Information</a></li>
+          <li><a href="#data-sharing"><span class="num">05</span> Data Sharing</a></li>
+          <li><a href="#data-security"><span class="num">06</span> Data Security</a></li>
+          <li><a href="#your-rights"><span class="num">07</span> Your Rights and Choices</a></li>
+          <li><a href="#european-users-gdpr-and-california-residents-ccpa"><span class="num">08</span> European Users (GDPR) and California Residents (CCPA)</a></li>
+          <li><a href="#childrens-privacy"><span class="num">09</span> Children's Privacy</a></li>
+          <li><a href="#contact"><span class="num">10</span> Contact Us</a></li>
+          <li><a href="#changes"><span class="num">11</span> Changes to This Policy</a></li>
+        </ol>
+      </div>
+    </nav>
+
+    <div class="doc-body">
+
+      <section id="introduction" class="reveal">
+        <h2><span class="num">01</span><span class="h-title">Introduction</span></h2>
+        <p>Shellby ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+        <div class="note">
+          <p><strong>Key Point: Minimal Data Collection.</strong> Shellby has no accounts and keeps your recipes, favorites and lists on your device. The only data our own server receives is what it needs to check a purchase with Apple or Google (see "In-App Purchases" below).</p>
+        </div>
+      </section>
+
+      <section id="coppa" class="reveal">
+        <h2><span class="num">02</span><span class="h-title">COPPA Compliance</span></h2>
+        <p>This app is not directed at children under 13. We do not knowingly collect personal information from children under 13. Our age-gate system prevents minors from accessing features that involve data processing. If we learn that a child under 13 has provided us with personal information, we will delete it immediately.</p>
+      </section>
+
+      <section id="information-we-collect" class="reveal">
+        <h2><span class="num">03</span><span class="h-title">Information We Collect</span></h2>
+        <h3>1. Local Data Storage</h3>
+        <p>All your data is stored <strong>locally on your device</strong> using encrypted local storage:</p>
+        <ul>
+          <li>Favorite recipes</li>
+          <li>Shopping list items</li>
+          <li>App settings and preferences</li>
+          <li>Recipe viewing history</li>
+          <li>Premium purchase status</li>
+        </ul>
+        <p>This data never leaves your device unless you explicitly use the Export feature. Your premium status is the one exception: see the next section.</p>
+
+        <h3>2. In-App Purchases</h3>
+        <p>Payment is handled entirely by Apple (App Store) or Google (Play Store). We never see your name, payment card or store account.</p>
+        <p>When you buy or restore Premium, the app sends the purchase to our verification server at api.shellby.app, which asks Apple or Google whether it is genuine. Each request contains:</p>
+        <ul>
+          <li>the product you bought, and the purchase or transaction ID</li>
+          <li>the store's signed purchase record (Apple) or purchase token (Google)</li>
+          <li>a random install ID the app creates once (not linked to your device, name or store account)</li>
+          <li>on supported devices, a device-integrity token from Apple App Attest or Google Play Integrity, used to check that the request comes from the real app</li>
+          <li>your IP address, which every internet request carries</li>
+        </ul>
+        <p>The server keeps a short record so one purchase can't be copied to many devices: a one-way hash of the purchase ID (never the ID or token itself), the install ID, the product, and when it was first and last seen. These records are deleted 12 months after their last use. Server logs, which include IP addresses, are kept for up to 30 days. Nothing else is stored, and no account is created.</p>
+
+        <h3>3. Analytics</h3>
+        <p>If you have confirmed adult age (13+) via our age screen, anonymized analytics data is sent via Firebase Analytics to help us improve the app. You can disable this at any time in Settings → Privacy. No analytics data is collected from users under 13.</p>
+
+        <h3>4. Crash Reporting</h3>
+        <p>If the app crashes, anonymized crash data may be sent via Firebase Crashlytics to help us fix bugs. This is enabled only after you confirm you are 13 or older. No crash data is collected from users under 13.</p>
+
+        <h3>5. Photos and Fonts</h3>
+        <p>Recipe photos are loaded from Wikimedia Commons, and some display fonts are downloaded from Google Fonts the first time they are used. These services receive your IP address, as any website you open would; the app sends them nothing else.</p>
+      </section>
+
+      <section id="how-we-use" class="reveal">
+        <h2><span class="num">04</span><span class="h-title">How We Use Your Information</span></h2>
+        <ul>
+          <li><strong>App Functionality:</strong> To provide recipe browsing, cooking mode, and timer features</li>
+          <li><strong>Favorites &amp; Shopping List:</strong> To save your preferences locally</li>
+          <li><strong>Purchase Verification:</strong> To check purchases with Apple or Google and stop one purchase from being copied to many devices</li>
+          <li><strong>Crash Reporting:</strong> To identify and fix bugs</li>
+          <li><strong>Analytics (opt-in):</strong> To improve app features and performance</li>
+        </ul>
+      </section>
+
+      <section id="data-sharing" class="reveal">
+        <h2><span class="num">05</span><span class="h-title">Data Sharing</span></h2>
+        <p><strong>We do not sell, trade, or rent your personal information to third parties.</strong> Advertising (Google AdMob) and analytics are only enabled for users who have confirmed adult age; no ads or tracking are served to users under 13. Data may be processed by:</p>
+        <ul>
+          <li>Google (Firebase Analytics, Firebase Crashlytics, AdMob for adult-confirmed users; Google Play, to verify Android purchases; Google Fonts)</li>
+          <li>Apple (App Store, to verify iOS purchases)</li>
+          <li>Fly.io, which hosts our verification server</li>
+          <li>Neon, which hosts the database for the purchase records (in Germany)</li>
+          <li>Wikimedia Commons, for recipe photos</li>
+        </ul>
+        <p>These providers have their own privacy policies and data processing practices.</p>
+      </section>
+
+      <section id="data-security" class="reveal">
+        <h2><span class="num">06</span><span class="h-title">Data Security</span></h2>
+        <p>Apart from the purchase records described above, your data is stored locally on your device:</p>
+        <ul>
+          <li>Your favorites and settings are as secure as your device</li>
+          <li>We recommend using device lock screen security</li>
+          <li>Backups are your responsibility via the Export feature</li>
+        </ul>
+        <p>Local storage is encrypted using AES-256 encryption with keys stored in the platform keystore (iOS Keychain / Android Keystore). Sensitive data shared with home-screen widgets (such as your shopping list) is encrypted before it leaves the app's encrypted storage.</p>
+        <p><strong>Exported backups are not encrypted by the app.</strong> They are created only when you choose the Export feature and are your responsibility to store securely.</p>
+      </section>
+
+      <section id="your-rights" class="reveal">
+        <h2><span class="num">07</span><span class="h-title">Your Rights and Choices</span></h2>
+        <ul>
+          <li><strong>Export Your Data:</strong> Use the "Export Data" feature in Settings to create a JSON backup of your favorites and settings.</li>
+          <li><strong>Delete Your Data:</strong> Use "Clear all data" in Settings → Privacy to remove your locally stored data, or uninstall the app. Your age confirmation and purchase entitlement are kept so the app does not re-ask for them or degrade a paid plan.</li>
+          <li><strong>Withdraw Consent:</strong> You can disable analytics tracking at any time in Settings.</li>
+          <li><strong>Purchase Records:</strong> Because there is no account, we can't tell which server record is yours. To have it deleted, email <a href="mailto:privacy@shellby.app">privacy@shellby.app</a> with the order or transaction ID from your Apple or Google receipt, and we will delete the matching record.</li>
+        </ul>
+      </section>
+
+      <section id="european-users-gdpr-and-california-residents-ccpa" class="reveal">
+        <h2><span class="num">08</span><span class="h-title">European Users (GDPR) and California Residents (CCPA)</span></h2>
+        <p>Agizy LLC, the publisher of Shellby, is the controller of the data described here. We process it on these legal bases:</p>
+        <ul>
+          <li><strong>Contract:</strong> checking a purchase so we can deliver what you bought</li>
+          <li><strong>Legitimate interests:</strong> preventing one purchase from being copied to many devices, and keeping the server secure (logs)</li>
+          <li><strong>Consent:</strong> analytics, which you can turn off in Settings</li>
+        </ul>
+        <p>You have the right to access, correct or delete your data, to object to its processing, and to complain to your local data protection authority. To use these rights, email <a href="mailto:privacy@shellby.app">privacy@shellby.app</a>. We do not sell or share personal information as defined by the CCPA.</p>
+      </section>
+
+      <section id="childrens-privacy" class="reveal">
+        <h2><span class="num">09</span><span class="h-title">Children's Privacy</span></h2>
+        <p>We comply with the Children's Online Privacy Protection Act (COPPA). Our age-gate system:</p>
+        <ul>
+          <li>Asks for your age with a number wheel (a neutral age screen) the first time you use a feature that needs it, such as cooking along, sharing or Premium, and always before analytics, crash reporting, advertising or a new purchase begins. The number is kept only on your device, is never sent to us, and you can correct it under Settings → Privacy. Restoring an earlier purchase from Settings checks it with our server without the age screen, because the store requires restore to stay available; that check sends only the purchase details listed under "In-App Purchases"</li>
+          <li>Blocks analytics, advertising, tracking, and crash reporting for users under 13</li>
+          <li>Shows users under 13 an "Ask a parent" screen in place of social and paid features (discovery challenges, family sync, purchases)</li>
+          <li>Asks a cook under 8 to solve a multiplication question with an adult before cooking along, and pauses cooking along for 15 minutes after three wrong answers so an adult has time to come back</li>
+          <li>Lets a parent set an optional six-digit PIN that ends that pause immediately. The PIN is stored only on the device as a salted hash inside the same encrypted storage, is never sent to us, and can be removed in Settings → Privacy by entering it. A forgotten PIN can be cleared with Settings → Privacy → Clear all data, which removes the PIN but keeps the age setting</li>
+          <li>Never collects personal information from minors</li>
+        </ul>
+        <p>If you believe a child under 13 has provided us with data, contact us immediately at <a href="mailto:privacy@shellby.app">privacy@shellby.app</a>.</p>
+      </section>
+
+      <section id="contact" class="reveal">
+        <h2><span class="num">10</span><span class="h-title">Contact Us</span></h2>
+        <ul>
+          <li>Email: <a href="mailto:support@shellby.app">support@shellby.app</a></li>
+          <li>Privacy inquiries: <a href="mailto:privacy@shellby.app">privacy@shellby.app</a></li>
+        </ul>
+      </section>
+
+      <section id="changes" class="reveal">
+        <h2><span class="num">11</span><span class="h-title">Changes to This Policy</span></h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted at: <a href="https://agizy.github.io/shellby-legal/privacy-policy.html">https://agizy.github.io/shellby-legal/privacy-policy.html</a></p>
+        <p>Thank you for using Shellby!</p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-brand">Shellby<span class="dot" aria-hidden="true"></span>Agizy LLC</p>
+      <p>Privacy questions: <a href="mailto:privacy@shellby.app">privacy@shellby.app</a>. Support:
+        <a href="mailto:support@shellby.app">support@shellby.app</a>.</p>
+    </div>
+    <p>Last updated <time datetime="2026-12">December 2026</time></p>
+  </div>
+</footer>
 </body>
 </html>
