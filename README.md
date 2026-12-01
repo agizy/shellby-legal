@@ -43,15 +43,14 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 ## Publish
 
-Requires the `gh` CLI authenticated as `agizy`. The repo `agizy/shellby-legal` already exists and still serves the older plain layout (privacy
-policy and terms only). To publish this redesign, clone it, replace its files with this
-folder's, run the checks, then commit and push.
+Requires the `gh` CLI authenticated as `agizy`. The repo `agizy/shellby-legal` serves this folder
+(published 2026-12-01, replacing the older plain layout). This folder is not a git checkout: publish
+from a fresh clone.
 
 ```bash
-cd shellby-legal
 git clone https://github.com/agizy/shellby-legal.git /tmp/shellby-legal-pub
-rsync -a --delete --exclude .git ./ /tmp/shellby-legal-pub/
-cd /tmp/shellby-legal-pub && git add -A && git commit -m "Legal site: redesign with data deletion" && git push
+rsync -a --delete --exclude .git --exclude .DS_Store ./ /tmp/shellby-legal-pub/
+cd /tmp/shellby-legal-pub && git add -A && git commit -m "Legal site: <what changed>" && git push
 ```
 
 Then open the privacy, terms and data-deletion links from the app and confirm they load.
